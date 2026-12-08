@@ -1,0 +1,16 @@
+if SHIELD_LOCTG_LEFT
+
+config ZMK_KEYBOARD_NAME
+    default "loctg"
+
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+
+endif # SHIELD_LOCTG_LEFT
+
+if SHIELD_LOCTG_LEFT || SHIELD_LOCTG_RIGHT
+
+config ZMK_SPLIT
+    default y
+
+endif # SHIELD_LOCTG_LEFT || SHIELD_LOCTG_RIGHT
