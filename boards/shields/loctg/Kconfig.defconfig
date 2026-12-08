@@ -1,16 +1,15 @@
-if SHIELD_LOCTG_LEFT
-
+if SHIELD_LOCTG_RIGHT
 config ZMK_KEYBOARD_NAME
-    default "loctg"
-
+    default "Loctg"
 config ZMK_SPLIT_ROLE_CENTRAL
     default y
-
-endif # SHIELD_LOCTG_LEFT
+config BT_MAX_CONN
+    default 6
+config BT_MAX_PAIRED
+    default 6
+endif
 
 if SHIELD_LOCTG_LEFT || SHIELD_LOCTG_RIGHT
-
 config ZMK_SPLIT
     default y
-
-endif # SHIELD_LOCTG_LEFT || SHIELD_LOCTG_RIGHT
+endif
