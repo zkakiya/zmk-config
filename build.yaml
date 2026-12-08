@@ -21,5 +21,8 @@
 include:
   - board: xiao_ble//zmk
     shield: loctg_left
+    artifact-name: loctg_left
+
   - board: xiao_ble//zmk
     shield: loctg_right
+    artifact-name: loctg_right
